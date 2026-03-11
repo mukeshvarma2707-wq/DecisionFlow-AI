@@ -1,0 +1,6 @@
+streamlit
+groq
+pandas
+openai-whisper
+torch
+ffmpeg-python
